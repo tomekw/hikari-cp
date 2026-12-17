@@ -1,6 +1,7 @@
 ## unreleased
 
 * replaced `org.tobereplaced/lettercase` with `camel-snake-kebab`
+* fixed validation of `:connection-init-sql` option
 
 ## 4.1.1
 

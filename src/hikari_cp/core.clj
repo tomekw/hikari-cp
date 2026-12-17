@@ -5,10 +5,6 @@
   (:require [camel-snake-kebab.core :as csk]
             [clojure.spec.alpha :as s]))
 
-(comment
-  (csk/->camelCaseString :foo-bar)
-  )
-
 (def default-datasource-options
   {:allow-pool-suspension false
    :auto-commit           true
@@ -110,7 +106,7 @@
                           ::register-mbeans
                           ::validation-timeout]
                  :opt-un [::allow-pool-suspension
-                          ::connection-timeout
+                          ::connection-init-sql
                           ::transaction-isolation
                           ::leak-detection-threshold])
          ;; Make sure that if the user provides the class
@@ -175,7 +171,6 @@
 (defmethod translate-property :default [x] (csk/->camelCaseString x))
 
 (defn- add-datasource-property
-  ""
   [^HikariConfig config property value]
   (when-not (nil? value)
     (.addDataSourceProperty config (translate-property property) value)))
