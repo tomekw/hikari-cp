@@ -21,7 +21,7 @@
                 :scm {:url "https://github.com/tomekw/hikari-cp"
                       :connection "scm:git:git://github.com/tomekw/hikari-cp.git"
                       :developerConnection "scm:git:ssh://git@github.com/tomekw/hikari-cp.git"
-                      :tag (str "v" version)}
+                      :tag version}
                 :pom-data [[:description "A Clojure wrapper to HikariCP JDBC connection pool"]
                            [:url "https://github.com/tomekw/hikari-cp"]
                            [:licenses
