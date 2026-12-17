@@ -1,5 +1,7 @@
 ## unreleased
 
+* replaced `org.tobereplaced/lettercase` with `camel-snake-kebab`
+
 ## 4.1.1
 
 * bumped Clojure dependency to `1.12.8`

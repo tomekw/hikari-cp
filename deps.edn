@@ -1,7 +1,7 @@
 {:paths ["src"]
 
  :deps {org.clojure/clojure {:mvn/version "1.12.8"}
-        org.tobereplaced/lettercase {:mvn/version "1.0.0"}
+        camel-snake-kebab/camel-snake-kebab {:mvn/version "0.4.3"}
         com.zaxxer/HikariCP {:mvn/version "7.1.0"}}
 
  :aliases

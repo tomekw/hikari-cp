@@ -2,8 +2,12 @@
   (:import com.zaxxer.hikari.HikariConfig
            com.zaxxer.hikari.HikariDataSource
            javax.sql.DataSource)
-  (:require [org.tobereplaced.lettercase :refer [mixed-name]]
+  (:require [camel-snake-kebab.core :as csk]
             [clojure.spec.alpha :as s]))
+
+(comment
+  (csk/->camelCaseString :foo-bar)
+  )
 
 (def default-datasource-options
   {:allow-pool-suspension false
@@ -168,7 +172,7 @@
 (defmethod translate-property :tiny-int1is-bit [_] "tinyInt1isBit")
 (defmethod translate-property :use-ssl [_] "useSSL")
 (defmethod translate-property :useSSL [_] "useSSL")
-(defmethod translate-property :default [x] (mixed-name x))
+(defmethod translate-property :default [x] (csk/->camelCaseString x))
 
 (defn- add-datasource-property
   ""
