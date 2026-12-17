@@ -18,7 +18,7 @@ jobs:
         distribution: 'temurin'
 
     - name: Install Clojure CLI
-      uses: DeLaGuardo/setup-clojure@16.1.0
+      uses: DeLaGuardo/setup-clojure@13.8.0
       with:
         cli: latest
 
