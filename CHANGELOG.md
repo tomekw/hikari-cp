@@ -1,9 +1,11 @@
 ## unreleased
 
-## 4.1.0
+## 4.1.1
 
 * bumped Clojure dependency to `1.12.8`
 * fixed the SCM tag name in the generated pom.xml
+
+## 4.1.0
 
 * updated `HikariCP` to `7.1.0`
 * bumped Clojure dependency to `1.12.5`
