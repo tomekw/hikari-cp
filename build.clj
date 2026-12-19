@@ -26,8 +26,9 @@
                            [:url "https://github.com/tomekw/hikari-cp"]
                            [:licenses
                             [:license
-                             [:name "Eclipse Public License"]
-                             [:url "http://www.eclipse.org/legal/epl-v10.html"]]]]})
+                             [:name "EPL-1.0"]
+                             [:url "http://www.eclipse.org/legal/epl-v10.html"]
+                             [:distribution "repo"]]]]})
   (b/copy-dir {:src-dirs ["src" "resources"]
                :target-dir class-dir})
   (b/jar {:class-dir class-dir
